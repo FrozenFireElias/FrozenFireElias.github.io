@@ -65,7 +65,7 @@ Haru Hakase,Jr Agent,0,0,false,true
 Hollow33,Cadet,0,0,false,true
 Hroi,Cadet,0,0,false,true
 Hypernep,Cadet,0,0,false,true
-IBETA7,Manager,2,2,true,true
+IBETA7,Manager,1,2,true,true
 IneiFox,Cadet,0,0,false,true
 Insanitorium9,Officer,0,0,false,true
 ItsMeFuyu,Cadet,0,0,false,true
@@ -90,7 +90,7 @@ Minttiny,Cadet,0,0,false,true
 Modnar Dhorn,Cadet,0,0,false,true
 Mr ink,Officer,0,0,false,true
 Musket__,Cadet,0,0,false,true
-Mäks,Agent,1,0,false,true
+Mäks,Agent,1,0,true,true
 Narumiie,Special Agent,1,0,false,true
 Nep Nep Senpai,Manager,2,2,true,true
 NeptuneNep,Cadet,0,0,false,true
@@ -102,6 +102,7 @@ Pixelmon,Cadet,0,0,false,true
 ProjektR,Officer,0,0,false,true
 Pz․Grenadier 19,Cadet,0,0,false,true
 R4-V3N,Cadet,0,0,false,true
+Raine Desidia,Cadet,0,0,false,true
 Rommilia,Special Agent,0,0,true,true
 Samürai,Officer,0,0,false,true
 Scheintod,Officer,0,0,false,true
