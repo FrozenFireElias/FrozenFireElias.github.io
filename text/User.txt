@@ -92,17 +92,20 @@ Mr ink,Officer,0,0,false,true
 Musket__,Cadet,0,0,false,true
 Mäks,Agent,1,0,true,true
 Narumiie,Special Agent,1,0,false,true
+Naya≺3,Cadet,0,0,false,true
 Nep Nep Senpai,Manager,2,2,true,true
 NeptuneNep,Cadet,0,0,false,true
 NightstarIL,Cadet,0,0,false,true
 Noodleboy dbfd,Officer,0,0,false,true
 Oozeruk,Special Agent,0,0,true,true
 Perci_dot_exe,Cadet,0,0,false,true
+Phantom309,Cadet,0,0,false,true
 Pixelmon,Cadet,0,0,false,true
 ProjektR,Officer,0,0,false,true
 Pz․Grenadier 19,Cadet,0,0,false,true
 R4-V3N,Cadet,0,0,false,true
 Raine Desidia,Cadet,0,0,false,true
+Ravennes,Cadet,0,0,false,true
 Rommilia,Special Agent,0,0,true,true
 Samürai,Officer,0,0,false,true
 Scheintod,Officer,0,0,false,true
@@ -147,4 +150,5 @@ soulbladerz,Officer,0,0,false,true
 ᅳ,Cadet,0,0,false,true
 カピバラ,Manager,0,2,true,true
 人魚MainériaBrot༉,Field Agent,0,0,true,true
+Ｌｉｎｎ,Cadet,0,0,false,true
 ［月の兎Molli］,Cadet,0,0,false,true
