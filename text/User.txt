@@ -23,6 +23,7 @@ AbyssalVIN,Special Agent,0,0,false,true
 AckeAcke,Agent,2,0,true,true
 Actually Stoked,Officer,0,0,false,true
 Advanced Derp,Special Agent,0,0,false,true
+AfiliaFrostfang,Cadet,0,0,false,true
 Alesnya,Cadet,0,0,false,true
 Alicia Verdun,Agent,0,0,true,true
 Apple Bot,Special Agent,0,0,false,true
@@ -69,6 +70,7 @@ IBETA7,Manager,1,2,true,true
 IneiFox,Cadet,0,0,false,true
 Insanitorium9,Officer,0,0,false,true
 ItsMeFuyu,Cadet,0,0,false,true
+Jameegi,Cadet,0,0,false,true
 Jiddyo,Officer,0,0,false,true
 Joker Karma,Cadet,0,0,false,true
 JonyPhoney,Inspector,2,1,true,true
@@ -86,6 +88,7 @@ LunarGX,Cadet,0,0,false,true
 Lunashine,Cadet,0,0,false,true
 MCItech,Director,2,2,true,true
 MK MK,Cadet,0,0,false,true
+MapleWaffle,Cadet,0,0,false,true
 Minttiny,Cadet,0,0,false,true
 Modnar Dhorn,Cadet,0,0,false,true
 Mr ink,Officer,0,0,false,true
@@ -93,6 +96,7 @@ Musket__,Cadet,0,0,false,true
 Mäks,Agent,1,0,true,true
 Narumiie,Special Agent,1,0,false,true
 Naya≺3,Cadet,0,0,false,true
+Neophania,Cadet,0,0,false,true
 Nep Nep Senpai,Manager,2,2,true,true
 NeptuneNep,Cadet,0,0,false,true
 NightstarIL,Cadet,0,0,false,true
@@ -105,7 +109,7 @@ ProjektR,Officer,0,0,false,true
 Pz․Grenadier 19,Cadet,0,0,false,true
 R4-V3N,Cadet,0,0,false,true
 Raine Desidia,Cadet,0,0,false,true
-Ravennes,Cadet,0,0,false,true
+Ravennes,Cadet,1,0,false,true
 Rommilia,Special Agent,0,0,true,true
 Samürai,Officer,0,0,false,true
 Scheintod,Officer,0,0,false,true
@@ -122,7 +126,6 @@ SplashWall,Officer,0,0,false,true
 Sugar_Lillie,Cadet,0,0,false,true
 Suklo,Agent,0,0,false,true
 ThatTimTam,Cadet,0,0,false,true
-The Black Swan,Cadet,0,0,false,true
 ThePotatoKing23,Agent,0,0,false,true
 The_Impiersonator,Officer,0,0,false,true
 Tips,Special Agent,0,0,false,true
